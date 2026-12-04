@@ -4,6 +4,13 @@ Weekly sales forecasting for 45 Walmart stores (Feb 2010 to Oct 2012), built in 
 
 Built as part of my DEPI (Digital Egypt Pioneers) training.
 
+## At a glance
+
+- 6,435 weekly sales records, 45 stores, 143 weeks (Feb 2010 to Oct 2012)
+- Best model across all stores: tuned XGBoost, **MAPE 4.52%** and MAE $45,150 on the 2012 test year
+- Best single-store model: Prophet on Store 1, **MAPE 3.74%**
+- Holiday weeks average about $81,600 more in weekly sales than non-holiday weeks (t-test p = 0.0031)
+
 ## Data
 
 - Walmart weekly sales: 6,435 rows, 45 stores, 143 weeks (2010-02-05 to 2012-10-26)
